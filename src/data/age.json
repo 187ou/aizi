@@ -1,0 +1,13 @@
+{
+  "code": 200,
+  "message": "success",
+  "data": {
+    "total": 999,
+    "average": [
+      "100",
+      "888",
+      "666"
+    ],
+    "averageAge": "51.00"
+  }
+}
